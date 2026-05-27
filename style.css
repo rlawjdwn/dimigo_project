@@ -1,0 +1,68 @@
+body{
+    margin:0;
+    background-image: url("../images/1.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: "Rajdhani", sans-serif;
+}
+.container{
+    background-color: white;
+    min-height: 100vh;
+    box-shadow: rgba(136, 165, 191, 0.48) 6px 2px 16px 0px, rgba(255, 255, 255, 0.8) -6px -2px 16px 0px;
+    border-top: 10px solid blanchedalmond;
+    border-bottom: 10px solid blanchedalmond;
+    height: 100%;
+    min-height: 100vh;
+
+
+}
+.task-input{
+  transition: padding-top 0.2s ease, margin-top 0.2s ease;
+  width: 80%;
+  border: none;
+  border: 1px solid blanchedalmond; 
+}
+
+.task-area{
+    border:1px solid lightgrey;    
+}
+.task-tabs{
+    display:flex;
+    border-bottom:1px solid lightgrey;
+    position:relative;  
+}
+.task-tabs div{
+    padding: 1em;
+}
+#tab-underline{
+    height: 2px;
+    width:65px;
+    background-color: pink;
+    position: absolute;
+    left:0px;
+    padding:8px;
+    top:42px;
+}
+.task{
+    display:flex;
+    justify-content: space-between;
+    padding:1em;
+}
+.task-done{
+    text-decoration: line-through;
+}
+.task-tabs div{
+    cursor: pointer;
+}
+.color1{
+    color:blueviolet;
+}
+.color2{
+    color:red;
+}
+.color3{
+    color:blue;
+}
+.color4{
+    color:brown;
+}
